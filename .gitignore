@@ -1,0 +1,33 @@
+# Archivos ignorados por Git (seguridad)
+
+# Variables de entorno (contraseñas)
+.env
+.env.local
+.env.*.local
+
+# Dependencias
+node_modules/
+dist/
+build/
+vendor/
+
+# Configuración de VS Code
+.vscode/
+*.code-workspace
+
+# Archivos del sistema
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Bases de datos locales
+*.sqlite
+*.db
+*.sqlite3
+
+# Archivos de sistema operativo
+*.exe
+*.dll
+*.so
+*.dylib
