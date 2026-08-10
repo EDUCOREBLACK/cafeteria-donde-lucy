@@ -8,6 +8,7 @@ import productoRoutes from './productoRoutes';
 import mesaRoutes from './mesaRoutes';
 import reservaRoutes from './reservaRoutes';
 import reservaProductoRoutes from './reservaProductoRoutes';
+import mantenedorRoutes from './mantenedorRoutes';
 
 const router = Router();
 
@@ -37,5 +38,6 @@ router.use('/productos', productoRoutes);
 router.use('/mesas', mesaRoutes);
 router.use('/reservas', reservaRoutes);
 router.use('/reservas-productos', reservaProductoRoutes);
+router.use('/mantenedor', mantenedorRoutes);
 
 export default router;
