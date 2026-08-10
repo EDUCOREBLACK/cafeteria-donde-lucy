@@ -22,3 +22,4 @@ Sistema de gestión para la cafetería "Donde Lucy".
 
 ### 🚀 Estado del Proyecto
 🚧 En desarrollo activo
+# cafeteria-donde-lucy
